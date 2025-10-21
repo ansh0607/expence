@@ -1,7 +1,7 @@
 {
   "name": "fe",
   "private": true,
-  "homepage": "https://ansh0607.github.io/expence-trcker",
+  "homepage": "https://ansh0607.github.io/expence",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
